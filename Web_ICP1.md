@@ -29,7 +29,7 @@
 ![](https://github.com/srikarpavan/COMP-SCI490-0002-Web-Mobile-Programming/blob/master/Webprogramming%20FALL%202019/Web_ICP1/Documentation/fork1.PNG)
 
 ### branch creation
-![](https://github.com/srikarpavan/COMP-SCI490-0002-Web-Mobile-Programming/blob/master/Webprogramming%20FALL%202019/Web_ICP1/Documentation/fork1.PNG)
+![](https://github.com/srikarpavan/COMP-SCI490-0002-Web-Mobile-Programming/blob/master/Webprogramming%20FALL%202019/Web_ICP1/Documentation/branch.PNG)
 
 ###  branch for your repo and make a pull request
 ![](https://github.com/srikarpavan/COMP-SCI490-0002-Web-Mobile-Programming/blob/master/Webprogramming%20FALL%202019/Web_ICP1/Documentation/pullrequest.PNG)
